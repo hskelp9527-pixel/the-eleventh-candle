@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080d16">
+<title>第十一根蜡烛 · 金蝶星愿版</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#080d16;color:#f9f3e6;height:100%}body{font-family:"Microsoft YaHei UI","PingFang SC",sans-serif;display:grid;align-items:center;background:radial-gradient(ellipse at 38% 47%,#122337 0,#060a11 74%)}main{margin:auto;width:min(94vw,1460px,calc((100svh - 212px)*16/9));padding:20px 0}header,footer{display:flex;align-items:center;justify-content:space-between;gap:16px}header{margin:0 0 19px}h1{font-size:clamp(19px,2vw,32px);letter-spacing:.11em;margin:0 0 7px;font-weight:520}.en,.meta{font:10px/1.35 Arial,sans-serif;letter-spacing:.28em;color:#95a9bc}.meta{font-size:11px;letter-spacing:.14em}.stars{width:clamp(90px,19vw,206px);margin-left:auto}video{background:#04060b;width:100%;height:auto;aspect-ratio:16/9;display:block;box-shadow:0 20px 75px #0006;outline-offset:4px}footer{font-size:12px;line-height:1.9;color:#9aacbf;margin-top:18px;letter-spacing:.035em}footer span:first-child{color:#c7cfd9}#error{font-size:14px;line-height:1.7;color:#ffce8a}a{color:#f6cf89;text-decoration:none}kbd{font:inherit;color:#d7dbe4}body.playing header,body.playing footer{opacity:.28}header,footer{transition:opacity .5s}body.playing main:hover header,body.playing main:hover footer{opacity:1}@media(max-width:700px){main{width:96vw}.meta,footer span+span{display:none}header,footer{padding:0 5px}.stars{width:96px}}@media(max-height:460px) and (orientation:landscape){header,footer{display:none}main{width:min(100vw,177.77svh);padding:0}}
+nav{display:flex;justify-content:space-between;gap:6px;margin-top:14px}nav button{border:0;border-top:1px solid #485064;text-align:left;background:transparent;color:#b8bdc9;padding:10px 0 2px;font:inherit;font-size:13px;flex:1;letter-spacing:.04em;cursor:pointer}nav button[aria-current=true],nav button:hover{color:#ffd58a;border-color:#eec986}
+nav small{margin-right:9px;font:11px/1 monospace;color:#88a2b5}nav button[aria-current=true] small{color:#d8ab64}nav{transition:opacity .5s}body.playing nav{opacity:.4}body.playing nav:hover{opacity:1}
+@media(max-width:660px){nav small{display:block;margin-bottom:6px}nav button{font-size:11px}}@media(max-height:520px){nav{display:none}}
+details{margin-top:14px;color:#bccad7;font-size:13px}
+summary{cursor:pointer;letter-spacing:.08em;color:#e4be85}
+#compare{margin:20px 0 8px;display:grid;grid-template-columns:40% 54%;gap:5%;align-items:center}
+#piano,#notes{display:grid;gap:5px;min-width:0}
+#piano div,#notes div{display:flex;gap:4px}
+#piano span,#notes button{border-radius:4px;padding:.57em 0;background:#182435;flex:1;min-width:0;border:none;font:13px monospace;text-align:center;color:#b6c9da}
+#piano div:last-child{transform:translateX(2.4%)}
+#piano .off{color:#56667d}
+#notes button{cursor:pointer}
+#notes span{font-size:10px;display:block;line-height:1.4;color:inherit}
+#piano .hit,#notes .hit,#notes button:hover{background:#ffe0a2;color:#281a14}
+#read{font-variant-numeric:tabular-nums;color:#f7d199;margin:0 0 9px}
+@media(max-width:640px){#compare{grid-template-columns:1fr;gap:18px}}@media(max-height:460px) and (orientation:landscape){details{display:none}}
+</style>
+</head>
+<body>
+<main>
+<header><div><h1>第十一根蜡烛</h1><div class="en">THE ELEVENTH CANDLE &nbsp; · &nbsp; 星愿版</div></div>
+<svg viewBox="0 0 220 42" class="stars" aria-hidden="true"><defs><path id="f" d="M0 0Q-6-5 0-12Q6-5 0 0M-1 4H1V14H-1Z"/></defs>
+<g fill="#efb669" transform="translate(10 21)"><use href="#f"/><use href="#f" x="20"/><use href="#f" x="40"/><use href="#f" x="60"/><use href="#f" x="80"/><use href="#f" x="120"/><use href="#f" x="140"/><use href="#f" x="160"/><use href="#f" x="180"/><use href="#f" x="200"/></g>
+<g transform="translate(110,17) scale(1.24)" fill="#6fe4ff"><use href="#f"/></g></svg>
+<div class="meta">60 秒 &nbsp; / &nbsp; 2K &nbsp; / &nbsp; 60 FPS</div></header>
+<video id="movie" src="第十一根蜡烛_星愿版.mp4" poster="一盏星光.jpg" preload="metadata" playsinline controls aria-label="第十一根蜡烛，60 秒有声动画"></video>
+<p id="error" hidden>请将本页与「第十一根蜡烛_星愿版.mp4」放在同一目录，或<a href="第十一根蜡烛_星愿版.mp4">直接打开视频</a>。</p>
+<nav aria-label="按章节跳转">
+<button data-frame="1" aria-current="true"><small>00:00</small>屏中月</button>
+<button data-frame="421"><small>00:07</small>出屏</button>
+<button data-frame="780"><small>00:13</small>生日舞曲</button>
+<button data-frame="1720"><small>00:29</small>零号镇</button>
+<button data-frame="2161"><small>00:36</small>金蝶赴宴</button>
+<button data-frame="2701"><small>00:45</small>倒影</button>
+<button data-frame="3121"><small>00:52</small>许愿</button>
+</nav>
+<footer><span>2015 — 2026 &nbsp; · &nbsp; Happy 11th Birthday, OpenAI!</span><span><kbd>空格</kbd> 播放　<kbd>← →</kbd> 逐帧　<kbd>F</kbd> 全屏</span></footer>
+<details id="review"><summary>落键对照　·　25 音</summary>
+<div id="compare"><div><div id="read">点选任一音符，定位到触键帧</div><div id="piano"></div></div><div id="notes"></div></div></details>
+</main>
+<script>
+const m=document.getElementById('movie');
+const cues=[...document.querySelectorAll('button[data-frame]')];
+for (const b of cues) b.addEventListener('click',()=>{m.currentTime=(Number(b.dataset.frame)-1)/60;m.play().catch(()=>{});});
+m.addEventListener('timeupdate',()=>{let hit=cues[0];for(const b of cues)if(m.currentTime*60+.99999>=Number(b.dataset.frame)-.0001)hit=b;for(const b of cues)b.setAttribute('aria-current',String(b===hit));});
+function failed(){document.getElementById('error').hidden=false}
+m.addEventListener('error',failed);if(m.error)failed();
+for(const evt of ['play','pause','ended'])m.addEventListener(evt,()=>document.body.classList.toggle('playing',!m.paused&&!m.ended));
+document.addEventListener('keydown',async e=>{
+ if(e.target.tagName==='BUTTON'&&e.code==='Space')return;
+ if(e.ctrlKey||e.altKey||e.metaKey||!['Space','ArrowLeft','ArrowRight','KeyF'].includes(e.code))return;
+ e.preventDefault();
+ if(e.code==='Space'){if(!e.repeat){if(m.paused)await m.play();else m.pause()}return}
+ if(e.code==='KeyF'){if(!e.repeat){if(document.fullscreenElement)await document.exitFullscreen();else if(m.requestFullscreen)await m.requestFullscreen();else if(m.webkitEnterFullscreen)m.webkitEnterFullscreen()}return}
+ if(!m.readyState)return;
+ m.pause();const f=Math.max(0,Math.min(3599,Math.floor(m.currentTime*60+.001)+(e.code==='ArrowRight'?1:-1)));
+ m.currentTime=(f+.15)/60;
+},true);
+const notes=[[815, "2", "G4"], [834, "2", "G4"], [853, "E", "A4"], [891, "2", "G4"], [929, "T", "C5"], [967, "F", "B4"], [1043, "2", "G4"], [1062, "2", "G4"], [1081, "E", "A4"], [1119, "2", "G4"], [1157, "7", "D5"], [1195, "T", "C5"], [1271, "4", "G4"], [1290, "4", "G4"], [1309, "8", "G5"], [1347, "Y", "E5"], [1385, "T", "C5"], [1423, "F", "B4"], [1461, "E", "A4"], [1499, "J", "F5"], [1518, "J", "F5"], [1537, "Y", "E5"], [1575, "T", "C5"], [1613, "7", "D5"], [1651, "0", "C5"]];
+const controls=document.getElementById('notes'),review=document.getElementById('review');
+const keys={},marks=[];let last=-1,phrase;
+for(let s of ['1234567890','QWERTYUIOP','ASDFGHJKL;']){
+  const row=document.createElement('div');document.getElementById('piano').append(row);
+  for(let k of s){const t=document.createElement('span');t.textContent=k;row.append(t);keys[k]=t;if(!notes.some(a=>a[1]===k))t.className='off'}
+}
+for(let [i,[f,k,p]] of notes.entries()){
+  if([0,6,12,19].includes(i)){phrase=document.createElement('div');controls.append(phrase)}
+  const b=document.createElement('button');b.innerHTML=p+'<span>'+k+'</span>';b.title='第 '+f+' 帧，'+k+' 键，'+p;
+  b.onclick=()=>{m.pause();m.currentTime=(f-.8)/60};phrase.append(b);marks.push(b)
+}
+function highlight(t){
+  if(!review.open)return;
+  const f=Math.floor(t*60+.002)+1;
+  let i=notes.findLastIndex(n=>n[0]<=f);
+  if(i>=0&&f-notes[i][0]>=18)i=-1;
+  if(i===last)return;
+  if(last!==-1){marks[last].classList.remove('hit');keys[notes[last][1]].classList.remove('hit')}
+  if(i!==-1){marks[i].classList.add('hit');keys[notes[i][1]].classList.add('hit')}
+  document.getElementById('read').textContent=i<0?'点选任一音符，定位到触键帧':(i+1)+' / 25　'+notes[i][1]+' 键　'+notes[i][2]+'　·　第 '+notes[i][0]+' 帧';last=i;
+}
+if(m.requestVideoFrameCallback){
+  function refresh(_,meta){highlight(meta.mediaTime);m.requestVideoFrameCallback(refresh)}
+  m.requestVideoFrameCallback(refresh)
+}else m.addEventListener('timeupdate',()=>highlight(m.currentTime));
+review.ontoggle=()=>highlight(m.currentTime);m.addEventListener('seeked',()=>highlight(m.currentTime))
+</script>
+</body>
+</html>
